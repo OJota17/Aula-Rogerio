@@ -1,3 +1,7 @@
+#João Pedro G. Assis – R063AI0
+#Willian Armelin S. Moraes – G9945J4
+#PROGRAMAÇÃO ORIENTADA A OBJETO II
+
 def cadastro_cliente():
     print("\n Cadastro clientes")
     nome = input("Nome Completo:")
@@ -39,5 +43,6 @@ def menu():
             break
         else:
             print("Opção Invalida, Tente Novamente!")
+
 
 menu()
