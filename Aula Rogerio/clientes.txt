@@ -1,0 +1,2 @@
+João Pedro,123.456.789-00,joao@gmail.com,(19) 11111-1111
+willzão,987.654.321-00& C:/Users/Aluno/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/Aluno/Desktop/Aula Rogerio/main.py",will@gmail.com,(00) 23456-1010
