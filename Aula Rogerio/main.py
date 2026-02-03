@@ -1,4 +1,3 @@
-#João Pedro G. Assis – R063AI0
 #Willian Armelin S. Moraes – G9945J4
 #PROGRAMAÇÃO ORIENTADA A OBJETO II
 
@@ -46,3 +45,4 @@ def menu():
 
 
 menu()
+
